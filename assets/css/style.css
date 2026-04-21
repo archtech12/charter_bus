@@ -1,0 +1,95 @@
+/* Custom styles to enhance Bootstrap 5 for Charter Bus Booking System */
+
+:root {
+    --primary-blue: #004aad;
+    --dark-blue: #00337c;
+    --light-blue: #e6f0ff;
+    --accent-color: #ffc107;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.navbar {
+    padding: 0.8rem 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+}
+
+.table thead th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    color: #6c757d;
+}
+
+.badge {
+    padding: 0.5em 0.8em;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+/* Custom form styling */
+.form-control:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 0.25rem rgba(0, 74, 173, 0.15);
+}
+
+.hero-section {
+    padding: 80px 0;
+}
+
+/* Dashboard Sidebar/Nav refinement if needed */
+.admin-sidebar {
+    background: white;
+    height: 100%;
+    border-right: 1px solid #eee;
+}
+
+/* Modal refinements */
+.modal-content {
+    border: none;
+    border-radius: 12px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.modal-footer {
+    border-top: 1px solid #f0f0f0;
+}
+
+/* Scrollable tables on mobile */
+@media (max-width: 768px) {
+    .table-responsive {
+        border-radius: 8px;
+    }
+}

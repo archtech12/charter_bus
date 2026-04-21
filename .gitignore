@@ -1,0 +1,14 @@
+# Database credentials
+includes/config.php (if using production creds)
+
+# Image artifacts from generation
+*.png
+!assets/images/*.png
+
+# Local server logs
+error_log
+php_errors.log
+
+# OS files
+.DS_Store
+Thumbs.db
